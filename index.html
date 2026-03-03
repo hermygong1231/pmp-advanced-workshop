@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>软考项目管理高级备考工坊</title>
+  
+  <meta name="description" content="基于软考信息系统项目管理师考试大纲，30个核心考点帮你系统复习">
+  <meta name="keywords" content="软考,项目管理,高项,信息系统项目管理师,备考">
+  <meta name="author" content="Gear">
+  <meta name="language" content="zh-CN">
+  <meta name="robots" content="index, follow">
+  
+  <meta property="og:title" content="软考项目管理高级备考工坊">
+  <meta property="og:description" content="从十大知识领域到法律法规，系统掌握软考高项核心考点">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="软考项目管理高级备考工坊">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="软考项目管理高级备考工坊">
+  <meta name="twitter:description" content="从十大知识领域到法律法规，系统掌握软考高项核心考点">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#FBBF24">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/minimal.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="/" class="nav-brand">📚 软考高项</a>
+      <div class="nav-links">
+        <a href="learn.html" class="nav-link">学习</a>
+        <a href="flashcard.html" class="nav-link">闪卡</a>
+        <a href="roots.html" class="nav-link">索引</a>
+        <a href="progress.html" class="nav-link">进度</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1 class="hero-title">
+        <span>30个核心考点</span><br>
+        <span>系统掌握高级</span><br>
+        <span>项目管理知识</span>
+      </h1>
+      <p class="hero-subtitle">从十大知识领域到法律法规，系统掌握软考高项核心考点</p>
+      <div class="hero-cta">
+        <a href="learn.html" class="btn btn-primary btn-large">开始第一个考点 →</a>
+        <a href="flashcard.html" class="btn btn-secondary btn-large">闪卡复习</a>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="stat-grid">
+        <div class="stat-card card">
+          <div class="stat-value">30</div>
+          <div class="stat-label">核心考点</div>
+        </div>
+        <div class="stat-card card">
+          <div class="stat-value">10</div>
+          <div class="stat-label">知识领域</div>
+        </div>
+        <div class="stat-card card">
+          <div class="stat-value">5</div>
+          <div class="stat-label">过程组</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="demo-section">
+        <h2>先看看这些考点</h2>
+        <div class="demo-grid" id="demoGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-tagline">📚 软考高项，一次通过</p>
+    <p class="footer-desc">基于软考信息系统项目管理师考试大纲，用30个核心考点帮你系统复习。无论是初次备考还是二次冲刺，都能从中受益。</p>
+  </footer>
+
+  <script src="js/wordData.js"></script>
+  <script src="js/siteConfig.js"></script>
+  <script src="js/storage.js"></script>
+  <script>
+    const demoGrid = document.getElementById('demoGrid');
+    if (demoGrid && WordRoots) {
+      WordRoots.slice(0, 5).forEach(root => {
+        const card = document.createElement('div');
+        card.className = 'card demo-card';
+        card.innerHTML = `
+          <div class="demo-root">${root.root}</div>
+          <div class="demo-origin">${root.origin}</div>
+          <div class="demo-meaning">${root.meaning}</div>
+        `;
+        demoGrid.appendChild(card);
+      });
+    }
+  </script>
+</body>
+</html>
